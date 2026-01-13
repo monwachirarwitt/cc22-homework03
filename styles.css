@@ -1,73 +1,158 @@
-* { margin: 0;
+/* รีเซ็ตค่าพื้นฐาน */
+* {
+    margin: 0;
     padding: 0;
     box-sizing: border-box;
+    font-family: Arial, sans-serif; /* ฟอนต์มาตรฐาน */
 }
 
+body {
+    padding-top: 20px; /* เว้นขอบบนหน่อยเหมือนในรูปโจทย์ */
+}
 
-.container{
-    width: 1500px;
-    min-height: 100px;
-    background-color: rgb(233, 241, 241);
-    margin-top: 100px;
-    margin-inline: auto;
-    border: 50px;
-    box-shadow: 5px 5px 15px 5px #000000;
+/* กล่องใหญ่สุด (Navbar) */
+.navbar {
     display: flex;
-    justify-content: space-between;
+    justify-content: space-between; /* ดัน ซ้าย-กลาง-ขวา แยกกัน */
+    align-items: center; /* ให้ทุกอย่างอยู่กึ่งกลางแนวตั้ง */
+    padding: 0 20px;
+    height: 60px;
+    background-color: rgb(160, 205, 239);
+    /* เส้นขอบล่างบางๆ */
+    border-bottom: 1px solid #e5e5e5;
+    box-shadow: inset;
 }
-.postbox{
+
+/* --- ส่วนซ้าย --- */
+.left-section {
     display: flex;
+    align-items: center;
+    gap: 20px; /* ระยะห่างระหว่างเมนูกับโลโก้ */
 }
 
-img {
-    width: 30px;
-
-
-}
-.num2{
-    justify-content: space-between;
-    margin-left: 50px;
-   margin-top: 19px;
+.icon-menu {
+    width: 24px;
+    cursor: pointer;
 }
 
-.lpc{
-    /* border:1px solid blue; */
-    padding: 4px;
-    flex-basis: 100px;
-    flex-shrink: 1;
-    display:flex ;
-    flex-direction: row;
-    justify-content: space-around;
-
-    
+.logo {
+    display: flex;
+    align-items: center;
+    position: relative;
 }
 
-input{
-padding: 10px;
-width: 800px;
-height: 50px;
-
+.logo img {
+    height: 20px; /* ปรับขนาดโลโก้ YouTube */
 }
 
-.live{
+.logo span {
+    font-size: 10px;
+    color: gray;
+    position: absolute;
+    top: -5px;
+    right: -15px;
+}
+
+/* --- ส่วนกลาง (ค้นหา) --- */
+.center-section {
+    display: flex;
+    align-items: center;
+    flex: 1; /* ให้กินพื้นที่ตรงกลาง */
+    justify-content: center; /* จัดให้อยู่กลางจอ */
+    max-width: 700px; /* จำกัดความกว้างไม่ให้ยาวเกิน */
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    margin-right: 15px;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 10px 15px;
+    border: 1px solid #ccc;
+    border-radius: 20px 0 0 20px; /* มนแค่ด้านซ้าย */
+    border-right: none; /* ลบเส้นขวาออกเพื่อให้เชื่อมกับปุ่ม */
+    font-size: 16px;
+    outline: none; /* ลบเส้นสีฟ้าเวลาคลิก */
+}
+
+.search-btn {
+    width: 65px;
+    height: 40px;
+    background-color: #f8f8f8;
+    border: 1px solid #ccc;
+    border-radius: 0 20px 20px 0; /* มนแค่ด้านขวา */
+    cursor: pointer;
     display: flex;
     justify-content: center;
     align-items: center;
-
-
 }
-.picvdeo{
+
+.search-btn img {
+    width: 20px;
+    opacity: 0.6;
+}
+
+.mic-icon {
+    width: 40px;
+    height: 40px;
+    background-color: #f2f2f2;
+    border-radius: 50%; /* ทำเป็นวงกลม */
     display: flex;
     justify-content: center;
     align-items: center;
-
+    cursor: pointer;
 }
-.clip{
-        display: flex;
+
+.mic-icon img {
+    width: 20px;
+}
+
+/* --- ส่วนขวา --- */
+.right-section {
+    display: flex;
+    align-items: center;
+    gap: 20px; /* ระยะห่างของไอคอนแต่ละตัว */
+}
+
+.right-section .icon {
+    width: 24px;
+    cursor: pointer;
+}
+
+/* ทำปุ่มแจ้งเตือนที่มีตัวเลข */
+.notification-box {
+    position: relative; /* เพื่อให้ตัวเลขลอยเทียบกับกล่องนี้ */
+    display: flex;
+    align-items: center;
+}
+
+.badge {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    background-color: #cc0000;
+    color: white;
+    font-size: 10px;
+    padding: 2px 5px;
+    border-radius: 10px;
+    font-weight: bold;
+    border: 2px solid white;
+}
+
+/* โปรไฟล์วงกลมสีชมพู */
+.profile-icon {
+    width: 32px;
+    height: 32px;
+    background-color: #ba005d; /* สีชมพูเข้มแบบในรูป */
+    color: white;
+    border-radius: 50%;
+    display: flex;
     justify-content: center;
     align-items: center;
-
-
-
+    font-size: 18px;
+    cursor: pointer;
 }
-
